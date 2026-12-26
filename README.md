@@ -129,7 +129,7 @@ A concept is considered mastered when the learner can:
 
 ## Course Progress
 
-- [ ] Phase 0 - Repository and Development Environment Setup
+- [x] Phase 0 - Repository and Development Environment Setup
 - [ ] Module 01 - Functional Interfaces and Lambda Expressions
 - [ ] Module 02 - Java Generics and Method References
 - [ ] Module 03 - Optional Mastery
